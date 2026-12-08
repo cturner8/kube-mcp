@@ -3,7 +3,7 @@ module github.com/cturner8/kube-mcp
 go 1.26.0
 
 require (
-	github.com/auth0/go-jwt-middleware/v3 v3.4.0
+	github.com/auth0/go-jwt-middleware/v3 v3.4.1
 	github.com/modelcontextprotocol/go-sdk v1.8.0
 	k8s.io/apimachinery v0.37.2
 	k8s.io/client-go v0.37.2
